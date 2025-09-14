@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CSS & JS Animations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🎬 Bringing Web Pages to Life</h1>
+
+  <!-- 🎨✨ Part 1: CSS Animation -->
+  <section>
+    <h2>Animated Button (CSS Hover)</h2>
+    <button class="animated-btn">Hover Me!</button>
+  </section>
+
+  <!-- 📚✨ Part 2: JS Functions -->
+  <section>
+    <h2>Calculate Area</h2>
+    <label>Width: <input type="number" id="widthInput" /></label>
+    <label>Height: <input type="number" id="heightInput" /></label>
+    <button onclick="calculateAndShowArea()">Calculate Area</button>
+    <p id="areaResult"></p>
+  </section>
+
+  <!-- 🎨🎬 Part 3: JS + CSS Animation -->
+  <section>
+    <h2>Animate Box with JavaScript</h2>
+    <button id="animateBoxBtn">Animate Box</button>
+    <div id="animatedBox" class="box"></div>
+  </section>
+
+  <!-- Modal with slide/fade in/out -->
+  <section>
+    <h2>Popup Modal</h2>
+    <button id="openModalBtn">Show Modal</button>
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <p>This is a modal with a slide-in animation!</p>
+        <button id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
